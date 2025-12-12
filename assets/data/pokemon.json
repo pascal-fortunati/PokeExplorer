@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "frName": "Bulbizarre",
+    "frTypes": ["Plante", "Poison"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+    "height": 0.7,
+    "weight": 6.9,
+    "base_experience": 64,
+    "stats": [
+      {"name":"PV","value":45},
+      {"name":"Attaque","value":49},
+      {"name":"Défense","value":49},
+      {"name":"Attaque Spé.","value":65},
+      {"name":"Défense Spé.","value":65},
+      {"name":"Vitesse","value":45}
+    ],
+    "moves": [
+      {"name":"Fouet Lianes","desc":"Frappe avec des lianes."},
+      {"name":"Tranch’Herbe","desc":"Coup tranchant de type Plante."},
+      {"name":"Bombe Acide","desc":"Réduit la Défense Spé. de l’ennemi."},
+      {"name":"Bomb-Beurk","desc":"Projette des déchets toxiques."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/1.ogg"
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "frName": "Herbizarre",
+    "frTypes": ["Plante", "Poison"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png",
+    "height": 1.0,
+    "weight": 13.0,
+    "base_experience": 142,
+    "stats": [
+      {"name":"PV","value":60},
+      {"name":"Attaque","value":62},
+      {"name":"Défense","value":63},
+      {"name":"Attaque Spé.","value":80},
+      {"name":"Défense Spé.","value":80},
+      {"name":"Vitesse","value":60}
+    ],
+    "moves": [
+      {"name":"Tranch’Herbe","desc":"Coup tranchant de type Plante."},
+      {"name":"Synthèse","desc":"Récupère des PV selon la météo."},
+      {"name":"Bomb-Beurk","desc":"Projette des déchets toxiques."},
+      {"name":"Canon Graine","desc":"Tirs de graines rapides."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/2.ogg"
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "frName": "Florizarre",
+    "frTypes": ["Plante", "Poison"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png",
+    "height": 2.0,
+    "weight": 100.0,
+    "base_experience": 236,
+    "stats": [
+      {"name":"PV","value":80},
+      {"name":"Attaque","value":82},
+      {"name":"Défense","value":83},
+      {"name":"Attaque Spé.","value":100},
+      {"name":"Défense Spé.","value":100},
+      {"name":"Vitesse","value":80}
+    ],
+    "moves": [
+      {"name":"Lance-Soleil","desc":"Puissante attaque solaire."},
+      {"name":"Giga-Sangsue","desc":"Absorbe les PV de l’ennemi."},
+      {"name":"Bomb-Beurk","desc":"Projette des déchets toxiques."},
+      {"name":"Séisme","desc":"Secoue le sol pour infliger des dégâts."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/3.ogg"
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "frName": "Salamèche",
+    "frTypes": ["Feu"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+    "height": 0.6,
+    "weight": 8.5,
+    "base_experience": 62,
+    "stats": [
+      {"name":"PV","value":39},
+      {"name":"Attaque","value":52},
+      {"name":"Défense","value":43},
+      {"name":"Attaque Spé.","value":60},
+      {"name":"Défense Spé.","value":50},
+      {"name":"Vitesse","value":65}
+    ],
+    "moves": [
+      {"name":"Flammèche","desc":"Petites flammes qui brûlent."},
+      {"name":"Griffe","desc":"Griffe l’ennemi pour infliger des dégâts."},
+      {"name":"Danseflamme","desc":"Enveloppe l’ennemi de flammes."},
+      {"name":"Lance-Flammes","desc":"Puissant jet de flammes."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/4.ogg"
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "frName": "Reptincel",
+    "frTypes": ["Feu"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png",
+    "height": 1.1,
+    "weight": 19.0,
+    "base_experience": 142,
+    "stats": [
+      {"name":"PV","value":58},
+      {"name":"Attaque","value":64},
+      {"name":"Défense","value":58},
+      {"name":"Attaque Spé.","value":80},
+      {"name":"Défense Spé.","value":65},
+      {"name":"Vitesse","value":80}
+    ],
+    "moves": [
+      {"name":"Lance-Flammes","desc":"Puissant jet de flammes."},
+      {"name":"Tranche","desc":"Attaque tranchante."},
+      {"name":"Queue de Fer","desc":"Frappe avec une queue métallique."},
+      {"name":"Déflagration","desc":"Immense gerbe de flammes."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/5.ogg"
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "frName": "Dracaufeu",
+    "frTypes": ["Feu", "Vol"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/6.png",
+    "height": 1.7,
+    "weight": 90.5,
+    "base_experience": 240,
+    "stats": [
+      {"name":"PV","value":78},
+      {"name":"Attaque","value":84},
+      {"name":"Défense","value":78},
+      {"name":"Attaque Spé.","value":109},
+      {"name":"Défense Spé.","value":85},
+      {"name":"Vitesse","value":100}
+    ],
+    "moves": [
+      {"name":"Lance-Flammes","desc":"Puissant jet de flammes."},
+      {"name":"Draco-Griffe","desc":"Griffes draconiques."},
+      {"name":"Canicule","desc":"Chaleur intense qui blesse."},
+      {"name":"Vol","desc":"S’envole puis attaque."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/6.ogg"
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "frName": "Carapuce",
+    "frTypes": ["Eau"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+    "height": 0.5,
+    "weight": 9.0,
+    "base_experience": 63,
+    "stats": [
+      {"name":"PV","value":44},
+      {"name":"Attaque","value":48},
+      {"name":"Défense","value":65},
+      {"name":"Attaque Spé.","value":50},
+      {"name":"Défense Spé.","value":64},
+      {"name":"Vitesse","value":43}
+    ],
+    "moves": [
+      {"name":"Pistolet à O","desc":"Jet d’eau pressurisé."},
+      {"name":"Écume","desc":"Bulles d’eau qui blessent."},
+      {"name":"Morsure","desc":"Mord l’ennemi."},
+      {"name":"Hydrocanon","desc":"Canon d’eau puissant."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/7.ogg"
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "frName": "Carabaffe",
+    "frTypes": ["Eau"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/8.png",
+    "height": 1.0,
+    "weight": 22.5,
+    "base_experience": 142,
+    "stats": [
+      {"name":"PV","value":59},
+      {"name":"Attaque","value":63},
+      {"name":"Défense","value":80},
+      {"name":"Attaque Spé.","value":65},
+      {"name":"Défense Spé.","value":80},
+      {"name":"Vitesse","value":58}
+    ],
+    "moves": [
+      {"name":"Cascade","desc":"Chute d’eau qui blesse."},
+      {"name":"Morsure","desc":"Mord l’ennemi."},
+      {"name":"Tour Rapide","desc":"Retire les effets statuts terrain."},
+      {"name":"Hydrocanon","desc":"Canon d’eau puissant."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/8.ogg"
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "frName": "Tortank",
+    "frTypes": ["Eau"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/9.png",
+    "height": 1.6,
+    "weight": 85.5,
+    "base_experience": 239,
+    "stats": [
+      {"name":"PV","value":79},
+      {"name":"Attaque","value":83},
+      {"name":"Défense","value":100},
+      {"name":"Attaque Spé.","value":85},
+      {"name":"Défense Spé.","value":105},
+      {"name":"Vitesse","value":78}
+    ],
+    "moves": [
+      {"name":"Hydrocanon","desc":"Canon d’eau puissant."},
+      {"name":"Laser Glace","desc":"Rayon glacé qui peut geler."},
+      {"name":"Tacle Lourd","desc":"Charge puissante."},
+      {"name":"Séisme","desc":"Secoue le sol pour infliger des dégâts."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/9.ogg"
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "frName": "Pikachu",
+    "frTypes": ["Electrik"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+    "height": 0.4,
+    "weight": 6.0,
+    "base_experience": 112,
+    "stats": [
+      {"name":"PV","value":35},
+      {"name":"Attaque","value":55},
+      {"name":"Défense","value":40},
+      {"name":"Attaque Spé.","value":50},
+      {"name":"Défense Spé.","value":50},
+      {"name":"Vitesse","value":90}
+    ],
+    "moves": [
+      {"name":"Éclair","desc":"Décharge électrique."},
+      {"name":"Fatal-Foudre","desc":"Puissant éclair difficile à éviter."},
+      {"name":"Queue de Fer","desc":"Frappe avec une queue métallique."},
+      {"name":"Coup d’Jus","desc":"Onde électrique qui peut paralyser."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/25.ogg"
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "frName": "Évoli",
+    "frTypes": ["Normal"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+    "height": 0.3,
+    "weight": 6.5,
+    "base_experience": 65,
+    "stats": [
+      {"name":"PV","value":55},
+      {"name":"Attaque","value":55},
+      {"name":"Défense","value":50},
+      {"name":"Attaque Spé.","value":45},
+      {"name":"Défense Spé.","value":65},
+      {"name":"Vitesse","value":55}
+    ],
+    "moves": [
+      {"name":"Charge","desc":"Charge l’ennemi."},
+      {"name":"Météores","desc":"Attaque qui ne rate jamais."},
+      {"name":"Câlinerie","desc":"Attaque Fée qui peut baisser l’Attaque."},
+      {"name":"Mâchouille","desc":"Mord l’ennemi."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/133.ogg"
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "frName": "Mewtwo",
+    "frTypes": ["Psy"],
+    "imageUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png",
+    "height": 2.0,
+    "weight": 122.0,
+    "base_experience": 306,
+    "stats": [
+      {"name":"PV","value":106},
+      {"name":"Attaque","value":110},
+      {"name":"Défense","value":90},
+      {"name":"Attaque Spé.","value":154},
+      {"name":"Défense Spé.","value":90},
+      {"name":"Vitesse","value":130}
+    ],
+    "moves": [
+      {"name":"Psyko","desc":"Puissante attaque psychique."},
+      {"name":"Ball’Ombre","desc":"Sphère d’énergie spectrale."},
+      {"name":"Laser Glace","desc":"Rayon glacé qui peut geler."},
+      {"name":"Tonnerre","desc":"Décharge électrique puissante."}
+    ],
+    "cryUrl": "https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/150.ogg"
+  }
+]
